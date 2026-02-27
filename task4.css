@@ -1,0 +1,79 @@
+
+.h{
+    color:rgb(67, 67, 213);
+    background-color: yellow;
+    width: 100%;
+    height:20px;
+    padding: 20px;
+    margin: 0px;
+    position:fixed;
+}
+.m1{
+    background-image: url("https://i.pinimg.com/736x/93/ea/49/93ea493e8f5786ff3a414c525e429f24.jpg");
+    height:300px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    padding-top: 100px;
+
+}
+.i1{
+    text-align: center;
+    letter-spacing: 5px;
+    font-weight: bolder;
+    font-size: larger;
+    word-spacing: 5px;
+}
+.i2{
+    text-align: center;
+    text-transform: capitalize;
+    word-spacing: 5px;
+}
+.b1{
+    margin-left: 720px;
+    background-color: green;
+    color: white;
+    border-radius: 10px;
+}
+.f1{
+    text-align: center;
+    word-spacing: 10px;
+    font-weight: bolder;
+    margin: 50px;
+}
+.c1{
+    background-color: rgba(107, 178, 250, 0.925);
+    border: 2px solid transparent;
+    margin: 10px;
+    height: 500px;
+    width: 300px;
+    background-size: cover; 
+}
+.p1{
+    text-align:justify;
+    text-indent: 30px;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+.p2{
+    text-align: center;
+    font-weight: bolder;
+    font-size: larger;
+}
+.bb1{
+    background-color: green;
+    color: white;
+    border-radius: 10px;
+    margin-left: 100px;
+}
+.bb1:hover{
+    background:linear-gradient(to left, orange,white);
+}
+.c1:hover{
+    background:linear-gradient(to left, orange,red);
+}
+
+.c{
+    display: flex;
+    justify-content: center;
+}
